@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🧑‍💼 Admin Control Panel</h1>
+
+<div class="nav">
+<a href="dashboard.html">Dashboard</a>
+<a href="teams.html">Teams</a>
+<a href="ranking.html">Ranking</a>
+</div>
+
+<!-- ASSIGN PROJECT -->
+<div class="card">
+
+<h2>📌 Assign Project to Team</h2>
+
+<select id="teamSelect"></select>
+
+<input id="projectTitle" placeholder="Project Title">
+
+<textarea id="projectDesc" placeholder="Project Description"></textarea>
+
+<input type="file" id="projectFile">
+
+<button onclick="assignProject()">Assign Project</button>
+
+</div>
+
+<!-- PROJECT LIST -->
+<div class="card">
+
+<h2>📂 Assigned Projects</h2>
+
+<div id="projectList"></div>
+
+</div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

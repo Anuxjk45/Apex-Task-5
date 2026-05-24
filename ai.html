@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Smart AI Assistant</title>
+
+<link rel="stylesheet" href="ai.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>🤖 Smart AI Assistant Pro</h1>
+
+<div class="hint">
+Try: teams, ranking, target, help, dashboard, project
+</div>
+
+<div id="chatBox"></div>
+
+<div class="inputBox">
+
+<input id="input" placeholder="Ask me anything...">
+
+<button onclick="sendMsg()">Send</button>
+
+</div>
+
+<div class="quick">
+
+<button onclick="quick('help')">Help</button>
+<button onclick="quick('teams')">Teams</button>
+<button onclick="quick('ranking')">Ranking</button>
+<button onclick="quick('target')">Target</button>
+
+</div>
+
+</div>
+
+<script src="ai.js"></script>
+
+</body>
+</html>

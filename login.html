@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Login Page</title>
+
+<link rel="stylesheet" href="login.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>🚀 TeamForge Login</h1>
+
+<div class="box">
+
+<input id="email" placeholder="Enter Email">
+<input id="password" type="password" placeholder="Enter Password">
+
+</div>
+
+<div class="roleBox">
+
+<button onclick="setRole('user')">
+👤 User Login
+</button>
+
+<button onclick="setRole('admin')">
+🧑‍💼 Admin Login
+</button>
+
+</div>
+
+<button class="loginBtn" onclick="login()">
+Login
+</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

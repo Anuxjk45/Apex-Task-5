@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Kanban Board</title>
+
+<link rel="stylesheet"
+href="kanban.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📌 Kanban Board</h1>
+
+<div class="nav">
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="teams.html">Teams</a>
+
+<a href="ranking.html">Ranking</a>
+
+<a href="analytics.html">Analytics</a>
+
+<a href="kanban.html">Kanban</a>
+
+</div>
+
+<div class="board">
+
+<div class="column"
+ondrop="drop(event)"
+ondragover="allowDrop(event)">
+
+<h2>TODO</h2>
+
+<div class="task"
+draggable="true"
+ondragstart="drag(event)"
+id="t1">
+
+Design UI
+
+</div>
+
+<div class="task"
+draggable="true"
+ondragstart="drag(event)"
+id="t2">
+
+Setup API
+
+</div>
+
+</div>
+
+<div class="column"
+ondrop="drop(event)"
+ondragover="allowDrop(event)">
+
+<h2>DOING</h2>
+
+</div>
+
+<div class="column"
+ondrop="drop(event)"
+ondragover="allowDrop(event)">
+
+<h2>DONE</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="kanban.js"></script>
+
+</body>
+</html>

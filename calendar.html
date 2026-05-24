@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Smart Calendar</title>
+
+<link rel="stylesheet" href="calendar.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>📅 Smart Project Calendar</h1>
+
+<div class="topBar">
+
+<div class="clock" id="clock">
+00:00:00
+</div>
+
+<div class="quote">
+🔥 “Plan your day like a boss”
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h2>📌 Today Task</h2>
+<ul>
+<li>Finish Dashboard UI</li>
+<li>Team Meeting 6 PM</li>
+<li>Fix Bugs</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🚀 Upcoming</h2>
+<ul>
+<li>Project Submission</li>
+<li>Client Review</li>
+<li>Deployment</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🏆 Achievement</h2>
+<ul>
+<li>98% Target Completed</li>
+<li>Top Performer Updated</li>
+</ul>
+</div>
+
+</div>
+
+<div class="addTask">
+
+<input id="taskInput" placeholder="Add new task...">
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<div id="taskList"></div>
+
+</div>
+
+<script src="calendar.js"></script>
+
+</body>
+</html>

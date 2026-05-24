@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Teams</title>
+
+<link rel="stylesheet"
+href="teams.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>👥 Team Management</h1>
+
+<div class="nav">
+
+<a href="dashboard.html">
+Dashboard
+</a>
+
+<a href="teams.html">
+Teams
+</a>
+
+<a href="ranking.html">
+Ranking
+</a>
+
+<a href="analytics.html">
+Analytics
+</a>
+
+</div>
+
+<div class="formBox">
+
+<input
+type="text"
+id="name"
+placeholder="Member Name">
+
+<input
+type="email"
+id="email"
+placeholder="Email">
+
+<input
+type="number"
+id="target"
+placeholder="Target %">
+
+<button
+onclick="addMember()">
+
+Add Member
+
+</button>
+
+</div>
+
+<div id="teamList">
+
+</div>
+
+</div>
+
+<script src="teams.js">
+
+</script>
+
+</body>
+</html>

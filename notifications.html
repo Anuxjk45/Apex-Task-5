@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Notification Center</title>
+
+<link rel="stylesheet" href="notifications.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>🔔 Notification Center</h1>
+
+<div class="nav">
+
+<a href="dashboard.html">Dashboard</a>
+<a href="teams.html">Teams</a>
+<a href="ranking.html">Ranking</a>
+<a href="analytics.html">Analytics</a>
+
+</div>
+
+<div class="panel">
+
+<h3>Unread: <span id="count">0</span></h3>
+
+<button onclick="addNotification()">
++ Generate Notification
+</button>
+
+</div>
+
+<div id="list"></div>
+
+</div>
+
+<script src="notifications.js"></script>
+
+</body>
+</html>

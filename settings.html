@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Settings Panel</title>
+
+<link rel="stylesheet" href="settings.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>⚙ Settings Panel</h1>
+
+<div class="card">
+
+<h2>🎨 Theme Mode</h2>
+
+<button onclick="toggleTheme()">
+Toggle Dark / Light
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🔔 Notifications</h2>
+
+<label>
+<input type="checkbox" id="notify">
+Enable Notifications
+</label>
+
+</div>
+
+<div class="card">
+
+<h2>👤 Profile</h2>
+
+<input id="name" placeholder="Enter Name">
+
+<input id="email" placeholder="Enter Email">
+
+<button onclick="saveProfile()">
+Save Profile
+</button>
+
+<p id="profileData"></p>
+
+</div>
+
+<div class="card">
+
+<h2>📊 System Info</h2>
+
+<p id="info"></p>
+
+<button onclick="loadInfo()">
+Load Info
+</button>
+
+</div>
+
+</div>
+
+<script src="settings.js"></script>
+
+</body>
+</html>
